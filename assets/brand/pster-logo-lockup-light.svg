@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 280" width="1120" height="280" fill="none">
+  <title>Pster Logo Generator</title>
+  <g transform="translate(-14.1, 6.22) scale(0.27)">
+    <g id="pster-logo-mark">
+      <polygon id="pster-logo-backing" points="500,86 354,244 196,496 298,730 318,864 500,916 682,864 702,730 804,496 646,244" fill="#0F1115"/>
+      <g id="pster-logo-facets">
+        <polygon id="nib-shoulder-wing-left" points="334,344 218,496 314,704 342,682 268,502 362,378" fill="#A2AAB6"/>
+        <polygon id="nib-shoulder-wing-right" points="638,378 732,502 658,682 686,704 782,496 666,344" fill="#A2AAB6"/>
+        <polygon id="collar-side-bevel-left" points="316,752 364,752 374,868 336,846" fill="#A2AAB6"/>
+        <polygon id="collar-side-bevel-right" points="664,846 626,868 636,752 684,752" fill="#A2AAB6"/>
+        <polygon id="nib-blade-main-left" points="489,108 489,434 436,496 489,558 489,712 374,712 296,502 388,356" fill="#FFFFFF"/>
+        <polygon id="nib-blade-main-right" points="612,356 704,502 626,712 511,712 511,558 564,496 511,434 511,108" fill="#FFFFFF"/>
+        <polygon id="nib-ferrule-collar" points="500,748 384,748 394,874 500,896 606,874 616,748" fill="#FFFFFF"/>
+        <polygon id="nib-accent-dart-left" points="318,326 366,260 372,336 334,344" fill="#D9531E"/>
+        <polygon id="nib-accent-dart-right" points="666,344 628,336 634,260 682,326" fill="#D9531E"/>
+        <polygon id="nib-breather-diamond" points="500,444 456,496 500,548 544,496" fill="#D9531E"/>
+      </g>
+    </g>
+  </g>
+  <g id="pster-logo-wordmark" transform="translate(248.3, 96.19) scale(0.8)">
+    <g transform="translate(0, 0)" fill="#0F1115">
+      <path d="M 0,0 H 22 V 110 H 0 Z"/>
+      <path d="M 22,0 L 63,0 A 39,39 0 0 1 63,78 L 42,78 L 33,58 L 63,58 A 19,19 0 0 0 63,20 L 22,20 Z"/>
+    </g>
+    <g transform="translate(114, 0)" fill="#0F1115">
+      <path d="M 92,0 L 32.5,0 A 32.5,32.5 0 0 0 32.5,65 L 63.5,65 A 12.5,12.5 0 0 1 63.5,90 L 4,90 L 4,110 L 63.5,110 A 32.5,32.5 0 0 0 63.5,45 L 32.5,45 A 12.5,12.5 0 0 1 32.5,20 L 92,20 Z"/>
+    </g>
+    <g transform="translate(220, 0)" fill="#0F1115">
+      <path d="M 0,0 H 102 V 20 H 62 V 110 H 40 V 20 H 0 Z"/>
+    </g>
+    <g transform="translate(334, 0)" fill="#0F1115">
+      <path d="M 0,0 H 90 V 20 H 22 V 45 H 80 V 65 H 22 V 90 H 90 V 110 H 0 Z"/>
+    </g>
+    <g transform="translate(440, 0)" fill="#0F1115">
+      <path d="M 0,0 H 22 V 110 H 0 Z"/>
+      <path d="M 22,0 L 63,0 A 39,39 0 0 1 77,75.4 L 104.3,110 L 77,110 L 36,58 L 63,58 A 19,19 0 0 0 63,20 L 22,20 Z"/>
+    </g>
+    <g transform="translate(591, 0)" fill="#D9531E">
+      <path d="M 0,0 H 22 V 90 H 84 V 110 H 0 Z"/>
+    </g>
+    <g transform="translate(685, 0)" fill="#D9531E">
+      <path d="M 55,0 A 55,55 0 1 0 55,110 A 55,55 0 1 0 55,0 Z M 55,20 A 35,35 0 1 0 55,90 A 35,35 0 1 0 55,20 Z" fill-rule="evenodd"/>
+    </g>
+    <g transform="translate(811, 0)" fill="#D9531E">
+      <path d="M 95.87,18.2 A 55,55 0 1 0 104,78.5 V 50 H 56 V 69 H 82.5 V 75.5 A 35,35 0 1 1 81.01,31.58 Z"/>
+    </g>
+    <g transform="translate(929, 0)" fill="#D9531E">
+      <path d="M 55,0 A 55,55 0 1 0 55,110 A 55,55 0 1 0 55,0 Z M 55,20 A 35,35 0 1 0 55,90 A 35,35 0 1 0 55,20 Z" fill-rule="evenodd"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none">
+  <title>Pster Logo Generator: ZERO-DEPENDENCY BRAND-AS-CODE COMPILER</title>
+  <rect width="1200" height="630" fill="#0F1115"/>
+  <g stroke="#262B36" stroke-opacity="0.45" stroke-width="1">
+    <line x1="60" y1="0" x2="60" y2="630"/>
+    <line x1="120" y1="0" x2="120" y2="630"/>
+    <line x1="180" y1="0" x2="180" y2="630"/>
+    <line x1="240" y1="0" x2="240" y2="630"/>
+    <line x1="300" y1="0" x2="300" y2="630"/>
+    <line x1="360" y1="0" x2="360" y2="630"/>
+    <line x1="420" y1="0" x2="420" y2="630"/>
+    <line x1="480" y1="0" x2="480" y2="630"/>
+    <line x1="540" y1="0" x2="540" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="660" y1="0" x2="660" y2="630"/>
+    <line x1="720" y1="0" x2="720" y2="630"/>
+    <line x1="780" y1="0" x2="780" y2="630"/>
+    <line x1="840" y1="0" x2="840" y2="630"/>
+    <line x1="900" y1="0" x2="900" y2="630"/>
+    <line x1="960" y1="0" x2="960" y2="630"/>
+    <line x1="1020" y1="0" x2="1020" y2="630"/>
+    <line x1="1080" y1="0" x2="1080" y2="630"/>
+    <line x1="1140" y1="0" x2="1140" y2="630"/>
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+    <line x1="0" y1="300" x2="1200" y2="300"/>
+    <line x1="0" y1="360" x2="1200" y2="360"/>
+    <line x1="0" y1="420" x2="1200" y2="420"/>
+    <line x1="0" y1="480" x2="1200" y2="480"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="0" y1="600" x2="1200" y2="600"/>
+  </g>
+  <rect x="0" y="0" width="1200" height="6" fill="#D9531E"/>
+  <rect x="339" y="318" width="120" height="6" rx="3" fill="#D9531E"/>
+  <g transform="translate(18.96, 126.82) scale(0.34)">
+    <g id="pster-logo-mark">
+      <g id="pster-logo-facets">
+        <polygon id="nib-shoulder-wing-left" points="334,344 218,496 314,704 342,682 268,502 362,378" fill="#A2AAB6"/>
+        <polygon id="nib-shoulder-wing-right" points="638,378 732,502 658,682 686,704 782,496 666,344" fill="#A2AAB6"/>
+        <polygon id="collar-side-bevel-left" points="316,752 364,752 374,868 336,846" fill="#A2AAB6"/>
+        <polygon id="collar-side-bevel-right" points="664,846 626,868 636,752 684,752" fill="#A2AAB6"/>
+        <polygon id="nib-blade-main-left" points="489,108 489,434 436,496 489,558 489,712 374,712 296,502 388,356" fill="#FFFFFF"/>
+        <polygon id="nib-blade-main-right" points="612,356 704,502 626,712 511,712 511,558 564,496 511,434 511,108" fill="#FFFFFF"/>
+        <polygon id="nib-ferrule-collar" points="500,748 384,748 394,874 500,896 606,874 616,748" fill="#FFFFFF"/>
+        <polygon id="nib-accent-dart-left" points="318,326 366,260 372,336 334,344" fill="#D9531E"/>
+        <polygon id="nib-accent-dart-right" points="666,344 628,336 634,260 682,326" fill="#D9531E"/>
+        <polygon id="nib-breather-diamond" points="500,444 456,496 500,548 544,496" fill="#D9531E"/>
+      </g>
+    </g>
+  </g>
+  <g id="pster-logo-wordmark" transform="translate(339, 208) scale(0.75)">
+    <g transform="translate(0, 0)" fill="#FFFFFF">
+      <path d="M 0,0 H 22 V 110 H 0 Z"/>
+      <path d="M 22,0 L 63,0 A 39,39 0 0 1 63,78 L 42,78 L 33,58 L 63,58 A 19,19 0 0 0 63,20 L 22,20 Z"/>
+    </g>
+    <g transform="translate(114, 0)" fill="#FFFFFF">
+      <path d="M 92,0 L 32.5,0 A 32.5,32.5 0 0 0 32.5,65 L 63.5,65 A 12.5,12.5 0 0 1 63.5,90 L 4,90 L 4,110 L 63.5,110 A 32.5,32.5 0 0 0 63.5,45 L 32.5,45 A 12.5,12.5 0 0 1 32.5,20 L 92,20 Z"/>
+    </g>
+    <g transform="translate(220, 0)" fill="#FFFFFF">
+      <path d="M 0,0 H 102 V 20 H 62 V 110 H 40 V 20 H 0 Z"/>
+    </g>
+    <g transform="translate(334, 0)" fill="#FFFFFF">
+      <path d="M 0,0 H 90 V 20 H 22 V 45 H 80 V 65 H 22 V 90 H 90 V 110 H 0 Z"/>
+    </g>
+    <g transform="translate(440, 0)" fill="#FFFFFF">
+      <path d="M 0,0 H 22 V 110 H 0 Z"/>
+      <path d="M 22,0 L 63,0 A 39,39 0 0 1 77,75.4 L 104.3,110 L 77,110 L 36,58 L 63,58 A 19,19 0 0 0 63,20 L 22,20 Z"/>
+    </g>
+    <g transform="translate(591, 0)" fill="#D9531E">
+      <path d="M 0,0 H 22 V 90 H 84 V 110 H 0 Z"/>
+    </g>
+    <g transform="translate(685, 0)" fill="#D9531E">
+      <path d="M 55,0 A 55,55 0 1 0 55,110 A 55,55 0 1 0 55,0 Z M 55,20 A 35,35 0 1 0 55,90 A 35,35 0 1 0 55,20 Z" fill-rule="evenodd"/>
+    </g>
+    <g transform="translate(811, 0)" fill="#D9531E">
+      <path d="M 95.87,18.2 A 55,55 0 1 0 104,78.5 V 50 H 56 V 69 H 82.5 V 75.5 A 35,35 0 1 1 81.01,31.58 Z"/>
+    </g>
+    <g transform="translate(929, 0)" fill="#D9531E">
+      <path d="M 55,0 A 55,55 0 1 0 55,110 A 55,55 0 1 0 55,0 Z M 55,20 A 35,35 0 1 0 55,90 A 35,35 0 1 0 55,20 Z" fill-rule="evenodd"/>
+    </g>
+  </g>
+  <text x="339" y="370" fill="#A2AAB6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="21" letter-spacing="1.2">ZERO-DEPENDENCY BRAND-AS-CODE COMPILER</text>
+  <text x="339" y="410" fill="#8B95A5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="0.8">Parametric SVG + Pure-Vector Typography  |  github.com/J-Pster</text>
+</svg>

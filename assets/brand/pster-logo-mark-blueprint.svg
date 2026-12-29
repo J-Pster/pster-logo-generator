@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" fill="none">
+  <title>Pster Logo Generator Blueprint</title>
+  <rect width="1000" height="1000" fill="#0F1115"/>
+  <g opacity="0.24">
+    <g>
+      <g id="pster-logo-facets">
+        <polygon id="nib-shoulder-wing-left" points="334,344 218,496 314,704 342,682 268,502 362,378" fill="#A2AAB6"/>
+        <polygon id="nib-shoulder-wing-right" points="638,378 732,502 658,682 686,704 782,496 666,344" fill="#A2AAB6"/>
+        <polygon id="collar-side-bevel-left" points="316,752 364,752 374,868 336,846" fill="#A2AAB6"/>
+        <polygon id="collar-side-bevel-right" points="664,846 626,868 636,752 684,752" fill="#A2AAB6"/>
+        <polygon id="nib-blade-main-left" points="489,108 489,434 436,496 489,558 489,712 374,712 296,502 388,356" fill="#FFFFFF"/>
+        <polygon id="nib-blade-main-right" points="612,356 704,502 626,712 511,712 511,558 564,496 511,434 511,108" fill="#FFFFFF"/>
+        <polygon id="nib-ferrule-collar" points="500,748 384,748 394,874 500,896 606,874 616,748" fill="#FFFFFF"/>
+        <polygon id="nib-accent-dart-left" points="318,326 366,260 372,336 334,344" fill="#D9531E"/>
+        <polygon id="nib-accent-dart-right" points="666,344 628,336 634,260 682,326" fill="#D9531E"/>
+        <polygon id="nib-breather-diamond" points="500,444 456,496 500,548 544,496" fill="#D9531E"/>
+      </g>
+    </g>
+  </g>
+  <g id="pster-logo-blueprint-guides" pointer-events="none">
+    <g stroke="#38BDF8" stroke-opacity="0.14" stroke-width="1">
+      <line x1="50" y1="0" x2="50" y2="1000"/>
+      <line x1="0" y1="50" x2="1000" y2="50"/>
+      <line x1="100" y1="0" x2="100" y2="1000"/>
+      <line x1="0" y1="100" x2="1000" y2="100"/>
+      <line x1="150" y1="0" x2="150" y2="1000"/>
+      <line x1="0" y1="150" x2="1000" y2="150"/>
+      <line x1="200" y1="0" x2="200" y2="1000"/>
+      <line x1="0" y1="200" x2="1000" y2="200"/>
+      <line x1="250" y1="0" x2="250" y2="1000"/>
+      <line x1="0" y1="250" x2="1000" y2="250"/>
+      <line x1="300" y1="0" x2="300" y2="1000"/>
+      <line x1="0" y1="300" x2="1000" y2="300"/>
+      <line x1="350" y1="0" x2="350" y2="1000"/>
+      <line x1="0" y1="350" x2="1000" y2="350"/>
+      <line x1="400" y1="0" x2="400" y2="1000"/>
+      <line x1="0" y1="400" x2="1000" y2="400"/>
+      <line x1="450" y1="0" x2="450" y2="1000"/>
+      <line x1="0" y1="450" x2="1000" y2="450"/>
+      <line x1="500" y1="0" x2="500" y2="1000"/>
+      <line x1="0" y1="500" x2="1000" y2="500"/>
+      <line x1="550" y1="0" x2="550" y2="1000"/>
+      <line x1="0" y1="550" x2="1000" y2="550"/>
+      <line x1="600" y1="0" x2="600" y2="1000"/>
+      <line x1="0" y1="600" x2="1000" y2="600"/>
+      <line x1="650" y1="0" x2="650" y2="1000"/>
+      <line x1="0" y1="650" x2="1000" y2="650"/>
+      <line x1="700" y1="0" x2="700" y2="1000"/>
+      <line x1="0" y1="700" x2="1000" y2="700"/>
+      <line x1="750" y1="0" x2="750" y2="1000"/>
+      <line x1="0" y1="750" x2="1000" y2="750"/>
+      <line x1="800" y1="0" x2="800" y2="1000"/>
+      <line x1="0" y1="800" x2="1000" y2="800"/>
+      <line x1="850" y1="0" x2="850" y2="1000"/>
+      <line x1="0" y1="850" x2="1000" y2="850"/>
+      <line x1="900" y1="0" x2="900" y2="1000"/>
+      <line x1="0" y1="900" x2="1000" y2="900"/>
+      <line x1="950" y1="0" x2="950" y2="1000"/>
+      <line x1="0" y1="950" x2="1000" y2="950"/>
+    </g>
+    <rect x="218" y="108" width="564" height="788" fill="none" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="10 8"/>
+    <line x1="500" y1="30" x2="500" y2="970" stroke="#D9531E" stroke-opacity="0.85" stroke-width="2.5" stroke-dasharray="14 8"/>
+    <circle cx="500" cy="496" r="248" fill="none" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <circle cx="500" cy="496" r="84" fill="none" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.5"/>
+    <g fill="none" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.4">
+      <polygon points="334,344 218,496 314,704 342,682 268,502 362,378"/>
+      <polygon points="638,378 732,502 658,682 686,704 782,496 666,344"/>
+      <polygon points="316,752 364,752 374,868 336,846"/>
+      <polygon points="664,846 626,868 636,752 684,752"/>
+      <polygon points="489,108 489,434 436,496 489,558 489,712 374,712 296,502 388,356"/>
+      <polygon points="612,356 704,502 626,712 511,712 511,558 564,496 511,434 511,108"/>
+      <polygon points="500,748 384,748 394,874 500,896 606,874 616,748"/>
+      <polygon points="318,326 366,260 372,336 334,344"/>
+      <polygon points="666,344 628,336 634,260 682,326"/>
+      <polygon points="500,444 456,496 500,548 544,496"/>
+    </g>
+    <g fill="#D9531E" stroke="#0F1115" stroke-width="1.5">
+      <circle cx="334" cy="344" r="3.6"/>
+      <circle cx="218" cy="496" r="3.6"/>
+      <circle cx="314" cy="704" r="3.6"/>
+      <circle cx="342" cy="682" r="3.6"/>
+      <circle cx="268" cy="502" r="3.6"/>
+      <circle cx="362" cy="378" r="3.6"/>
+      <circle cx="638" cy="378" r="3.6"/>
+      <circle cx="732" cy="502" r="3.6"/>
+      <circle cx="658" cy="682" r="3.6"/>
+      <circle cx="686" cy="704" r="3.6"/>
+      <circle cx="782" cy="496" r="3.6"/>
+      <circle cx="666" cy="344" r="3.6"/>
+      <circle cx="316" cy="752" r="3.6"/>
+      <circle cx="364" cy="752" r="3.6"/>
+      <circle cx="374" cy="868" r="3.6"/>
+      <circle cx="336" cy="846" r="3.6"/>
+      <circle cx="664" cy="846" r="3.6"/>
+      <circle cx="626" cy="868" r="3.6"/>
+      <circle cx="636" cy="752" r="3.6"/>
+      <circle cx="684" cy="752" r="3.6"/>
+      <circle cx="489" cy="108" r="3.6"/>
+      <circle cx="489" cy="434" r="3.6"/>
+      <circle cx="436" cy="496" r="3.6"/>
+      <circle cx="489" cy="558" r="3.6"/>
+      <circle cx="489" cy="712" r="3.6"/>
+      <circle cx="374" cy="712" r="3.6"/>
+      <circle cx="296" cy="502" r="3.6"/>
+      <circle cx="388" cy="356" r="3.6"/>
+      <circle cx="612" cy="356" r="3.6"/>
+      <circle cx="704" cy="502" r="3.6"/>
+      <circle cx="626" cy="712" r="3.6"/>
+      <circle cx="511" cy="712" r="3.6"/>
+      <circle cx="511" cy="558" r="3.6"/>
+      <circle cx="564" cy="496" r="3.6"/>
+      <circle cx="511" cy="434" r="3.6"/>
+      <circle cx="511" cy="108" r="3.6"/>
+      <circle cx="500" cy="748" r="3.6"/>
+      <circle cx="384" cy="748" r="3.6"/>
+      <circle cx="394" cy="874" r="3.6"/>
+      <circle cx="500" cy="896" r="3.6"/>
+      <circle cx="606" cy="874" r="3.6"/>
+      <circle cx="616" cy="748" r="3.6"/>
+      <circle cx="318" cy="326" r="3.6"/>
+      <circle cx="366" cy="260" r="3.6"/>
+      <circle cx="372" cy="336" r="3.6"/>
+      <circle cx="628" cy="336" r="3.6"/>
+      <circle cx="634" cy="260" r="3.6"/>
+      <circle cx="682" cy="326" r="3.6"/>
+      <circle cx="500" cy="444" r="3.6"/>
+      <circle cx="456" cy="496" r="3.6"/>
+      <circle cx="500" cy="548" r="3.6"/>
+      <circle cx="544" cy="496" r="3.6"/>
+    </g>
+  </g>
+</svg>

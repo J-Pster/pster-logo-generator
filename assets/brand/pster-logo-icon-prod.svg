@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" fill="none">
+  <title>Pster Logo Generator (prod)</title>
+  <defs>
+    <linearGradient id="pster-logo-rim-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#768094"/>
+      <stop offset="25%" stop-color="#3E4452"/>
+      <stop offset="70%" stop-color="#191C22"/>
+      <stop offset="100%" stop-color="#050608"/>
+    </linearGradient>
+    <linearGradient id="pster-logo-plate-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#383F4C"/>
+      <stop offset="35%" stop-color="#1B1F27"/>
+      <stop offset="75%" stop-color="#0E1015"/>
+      <stop offset="100%" stop-color="#050608"/>
+    </linearGradient>
+    <radialGradient id="pster-logo-plate-sheen" cx="50%" cy="18%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="76" y="96" width="848" height="848" rx="192" fill="#000000" fill-opacity="0.34"/>
+  <rect x="76" y="86" width="848" height="848" rx="192" fill="#000000" fill-opacity="0.26"/>
+  <rect x="76" y="76" width="848" height="848" rx="192" fill="url(#pster-logo-rim-grad)"/>
+  <rect x="87" y="87" width="826" height="826" rx="183" fill="url(#pster-logo-plate-bg)"/>
+  <rect x="87" y="87" width="826" height="826" rx="183" fill="url(#pster-logo-plate-sheen)"/>
+  <g transform="translate(112.59, 121.04) scale(0.77)" opacity="0.55">
+    <polygon id="pster-logo-backing" points="500,86 354,244 196,496 298,730 318,864 500,916 682,864 702,730 804,496 646,244" fill="#000000"/>
+  </g>
+  <g transform="translate(112.59, 107.04) scale(0.77)">
+    <g id="pster-logo-mark">
+      <g id="pster-logo-facets">
+        <polygon id="nib-shoulder-wing-left" points="334,344 218,496 314,704 342,682 268,502 362,378" fill="#A2AAB6"/>
+        <polygon id="nib-shoulder-wing-right" points="638,378 732,502 658,682 686,704 782,496 666,344" fill="#A2AAB6"/>
+        <polygon id="collar-side-bevel-left" points="316,752 364,752 374,868 336,846" fill="#A2AAB6"/>
+        <polygon id="collar-side-bevel-right" points="664,846 626,868 636,752 684,752" fill="#A2AAB6"/>
+        <polygon id="nib-blade-main-left" points="489,108 489,434 436,496 489,558 489,712 374,712 296,502 388,356" fill="#FFFFFF"/>
+        <polygon id="nib-blade-main-right" points="612,356 704,502 626,712 511,712 511,558 564,496 511,434 511,108" fill="#FFFFFF"/>
+        <polygon id="nib-ferrule-collar" points="500,748 384,748 394,874 500,896 606,874 616,748" fill="#FFFFFF"/>
+        <polygon id="nib-accent-dart-left" points="318,326 366,260 372,336 334,344" fill="#D9531E"/>
+        <polygon id="nib-accent-dart-right" points="666,344 628,336 634,260 682,326" fill="#D9531E"/>
+        <polygon id="nib-breather-diamond" points="500,444 456,496 500,548 544,496" fill="#D9531E"/>
+      </g>
+    </g>
+  </g>
+</svg>

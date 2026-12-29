@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" fill="none">
+  <title>Pster Logo Generator</title>
+  <g id="pster-logo-mark">
+    <g id="pster-logo-facets">
+      <polygon id="nib-shoulder-wing-left" points="334,344 218,496 314,704 342,682 268,502 362,378" fill="#D9531E" fill-opacity="0.58"/>
+      <polygon id="nib-shoulder-wing-right" points="638,378 732,502 658,682 686,704 782,496 666,344" fill="#D9531E" fill-opacity="0.58"/>
+      <polygon id="collar-side-bevel-left" points="316,752 364,752 374,868 336,846" fill="#D9531E" fill-opacity="0.58"/>
+      <polygon id="collar-side-bevel-right" points="664,846 626,868 636,752 684,752" fill="#D9531E" fill-opacity="0.58"/>
+      <polygon id="nib-blade-main-left" points="489,108 489,434 436,496 489,558 489,712 374,712 296,502 388,356" fill="#D9531E"/>
+      <polygon id="nib-blade-main-right" points="612,356 704,502 626,712 511,712 511,558 564,496 511,434 511,108" fill="#D9531E"/>
+      <polygon id="nib-ferrule-collar" points="500,748 384,748 394,874 500,896 606,874 616,748" fill="#D9531E"/>
+      <polygon id="nib-accent-dart-left" points="318,326 366,260 372,336 334,344" fill="#D9531E"/>
+      <polygon id="nib-accent-dart-right" points="666,344 628,336 634,260 682,326" fill="#D9531E"/>
+      <polygon id="nib-breather-diamond" points="500,444 456,496 500,548 544,496" fill="#D9531E"/>
+    </g>
+  </g>
+</svg>

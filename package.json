@@ -1,0 +1,32 @@
+{
+  "name": "pster-logo-generator",
+  "version": "1.0.0",
+  "description": "Zero-dependency Brand-as-Code vector logo, banner, app icon, OG card, and ANSI terminal mark compiler extracted and generalized from Harpia Studio.",
+  "type": "module",
+  "license": "MIT",
+  "author": "João Pster <57305252+J-Pster@users.noreply.github.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/J-Pster/pster-logo-generator.git"
+  },
+  "bin": {
+    "pster-logo": "./bin/pster-logo.mjs"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "node --test test/brand.test.ts",
+    "typecheck": "tsc --noEmit",
+    "brand:build": "node ./bin/pster-logo.mjs build --preset pster-logo --out .",
+    "brand:check": "node ./bin/pster-logo.mjs check --preset pster-logo --out .",
+    "brand:ascii": "node ./bin/pster-logo.mjs ascii --preset pster-logo"
+  },
+  "engines": {
+    "node": ">=22.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}
